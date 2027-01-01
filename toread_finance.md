@@ -166,6 +166,7 @@ http://www.londonfx.co.uk/
 2022 - https://sudeepraja.github.io/OPS1/
 2022 - https://www.acsu.buffalo.edu/~lloydtan/
 2022 - https://www.wallstreetoasis.com/resources/interviews/hedge-funds-interview-questions
+2027 - https://www.roadtooffer.com/tools/paper-lbo-practice (Free interactive Paper LBO and 400 IB technical interview practice)
 2022 - https://pyquantnews.com/the-pyquant-newsletter
 2022 - https://pyquantnews.com/free-guides/
 2022 - https://pyquantnews.com/ebooks/
